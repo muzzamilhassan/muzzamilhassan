@@ -92,21 +92,6 @@ I'm also expanding my knowledge of **Python, data analysis, and AI engineering**
 
 ---
 
-## 📊 GitHub Statistics
-
-![](https://github-readme-stats.vercel.app/api?username=muzzamilhassan&theme=dark&hide_border=true&show_icons=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=muzzamilhassan&theme=dark&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=muzzamilhassan&theme=dark&hide_border=true&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=muzzamilhassan&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
----
 
 ### 💡 My Engineering Philosophy
 
